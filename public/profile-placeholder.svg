@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" role="img" aria-labelledby="title desc">
+  <title id="title">Profile placeholder</title>
+  <desc id="desc">Abstract editorial placeholder portrait with warm tones.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ded4c6" />
+      <stop offset="100%" stop-color="#c6b6a3" />
+    </linearGradient>
+  </defs>
+  <rect width="720" height="900" fill="url(#bg)" />
+  <circle cx="540" cy="180" r="120" fill="#a22f22" opacity="0.18" />
+  <rect x="90" y="180" width="540" height="600" rx="28" fill="#f5f0e9" opacity="0.9" />
+  <circle cx="360" cy="390" r="120" fill="#8f7a67" opacity="0.55" />
+  <rect x="250" y="520" width="220" height="140" rx="18" fill="#8f7a67" opacity="0.42" />
+</svg>
