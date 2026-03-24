@@ -46,6 +46,14 @@ export const portfolioContent: PortfolioContent = {
       href: "https://linkedin.com/in/jatingupta4",
       stack: ["Python", "SQL", "EDA", "Reporting", "Documentation"],
       impact: "Delivered structured analysis and reporting support across core business data processes."
+    },
+    {
+      title: "HireLens | Job Market Skill Gap Analyzer",
+      summary: "Built a job market analytics project that maps analyst and BI hiring demand against my current skill profile.",
+      image: "/project-4.svg",
+      href: "/projects/hirelens",
+      stack: ["Python", "SQL", "SQLite", "HTML", "CSS", "JavaScript"],
+      impact: "Analyzed 180 job postings to identify top skills, best-fit roles, city opportunity clusters, and a 3-month upskilling roadmap."
     }
   ],
   skills: [

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="title">
+  <title id="title">HireLens project preview</title>
+  <rect width="800" height="520" fill="#ede4d8" />
+  <rect x="70" y="70" width="660" height="380" rx="22" fill="#f8f4ee" />
+  <rect x="112" y="118" width="220" height="42" rx="14" fill="#d8cab9" />
+  <rect x="112" y="184" width="144" height="210" rx="18" fill="#e4d7ca" />
+  <rect x="278" y="184" width="180" height="210" rx="18" fill="#efe5d9" />
+  <rect x="480" y="184" width="208" height="210" rx="18" fill="#e4d7ca" />
+  <rect x="132" y="220" width="104" height="12" rx="6" fill="#8f7a67" opacity="0.8" />
+  <rect x="132" y="246" width="82" height="38" rx="14" fill="#a22f22" opacity="0.88" />
+  <rect x="132" y="302" width="90" height="10" rx="5" fill="#bba998" />
+  <rect x="132" y="322" width="74" height="10" rx="5" fill="#bba998" />
+  <rect x="132" y="342" width="96" height="10" rx="5" fill="#bba998" />
+  <rect x="306" y="220" width="124" height="10" rx="5" fill="#8f7a67" opacity="0.82" />
+  <rect x="306" y="248" width="124" height="112" rx="18" fill="#f6efe7" />
+  <path d="M324 324 L352 296 L378 308 L408 262 L432 278" fill="none" stroke="#a22f22" stroke-linecap="round" stroke-linejoin="round" stroke-width="10" />
+  <circle cx="352" cy="296" r="7" fill="#a22f22" />
+  <circle cx="408" cy="262" r="7" fill="#a22f22" />
+  <rect x="510" y="220" width="120" height="10" rx="5" fill="#8f7a67" opacity="0.82" />
+  <rect x="510" y="250" width="148" height="16" rx="8" fill="#d5c6b6" />
+  <rect x="510" y="282" width="132" height="16" rx="8" fill="#d5c6b6" />
+  <rect x="510" y="314" width="160" height="16" rx="8" fill="#d5c6b6" />
+  <rect x="510" y="346" width="118" height="16" rx="8" fill="#d5c6b6" />
+</svg>
