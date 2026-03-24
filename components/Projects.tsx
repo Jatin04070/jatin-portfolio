@@ -13,8 +13,8 @@ export function Projects({ projects }: ProjectsProps) {
     <SectionShell
       id="projects"
       kicker="Selected Work"
-      title="Projects focused on analytics, reporting, and business clarity."
-      description="From dashboarding and churn modeling to market intelligence with measurable, decision-ready outputs."
+      title="Projects built around analytics, dashboards, and market insight."
+      description="Portfolio work spanning BI dashboards, machine learning, and job-market intelligence."
     >
       <div className="grid gap-5">
         {projects.map((project, index) => {

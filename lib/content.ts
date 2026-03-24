@@ -22,6 +22,23 @@ export const portfolioContent: PortfolioContent = {
     "During my Data Analyst internship at Beta Soft Technology, I cleaned and preprocessed structured datasets, wrote SQL queries for reporting, and ran exploratory data analysis to uncover trends and operational insights.",
     "I am focused on building a strong career in analytics and BI, combining SQL, Python, and stakeholder communication to turn raw data into practical outcomes."
   ],
+  experience: [
+    {
+      role: "Data Analyst Intern",
+      company: "Beta Soft Technology (BST)",
+      duration: "Sep 2024 - Nov 2024",
+      location: "New Delhi, India",
+      summary: "Supported reporting workflows through data cleaning, SQL analysis, documentation, and stakeholder-aligned tasks during a hands-on analytics internship.",
+      image: "/project-3.svg",
+      href: "https://linkedin.com/in/jatingupta4",
+      tools: ["Python", "SQL", "EDA", "Reporting", "Documentation"],
+      highlights: [
+        "Performed data cleaning and preprocessing on structured datasets using Python and SQL.",
+        "Wrote SQL queries using JOIN, GROUP BY, and aggregate functions for reporting needs.",
+        "Conducted exploratory data analysis to identify trends, patterns, and operational insights."
+      ]
+    }
+  ],
   projects: [
     {
       title: "Business Intelligence Sales Dashboard",
@@ -38,14 +55,6 @@ export const portfolioContent: PortfolioContent = {
       href: "https://github.com/Jatin04070/Churn-prediction-model",
       stack: ["Python", "Pandas", "scikit-learn", "SQL"],
       impact: "Compared Logistic Regression and Random Forest models using train-test split and confusion matrix evaluation."
-    },
-    {
-      title: "Data Analyst Internship (BST)",
-      summary: "Contributed to reporting workflows through data cleaning, SQL analysis, documentation, and stakeholder-aligned tasks.",
-      image: "/project-3.svg",
-      href: "https://linkedin.com/in/jatingupta4",
-      stack: ["Python", "SQL", "EDA", "Reporting", "Documentation"],
-      impact: "Delivered structured analysis and reporting support across core business data processes."
     },
     {
       title: "HireLens | Job Market Skill Gap Analyzer",

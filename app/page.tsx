@@ -1,5 +1,6 @@
 import { About } from "@/components/About";
 import { Contact } from "@/components/Contact";
+import { Experience } from "@/components/Experience";
 import { Hero } from "@/components/Hero";
 import { Nav } from "@/components/Nav";
 import { Projects } from "@/components/Projects";
@@ -14,6 +15,7 @@ export default function Home() {
       <main className="mx-auto w-full max-w-6xl px-6 pb-20 md:px-8">
         <Hero profile={portfolioContent.profile} />
         <About paragraphs={portfolioContent.about} />
+        <Experience experiences={portfolioContent.experience} />
         <Projects projects={portfolioContent.projects} />
         <Skills skills={portfolioContent.skills} />
         <ResumeCTA resumeUrl={portfolioContent.profile.resumeUrl} />
